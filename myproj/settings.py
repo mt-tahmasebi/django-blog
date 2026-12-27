@@ -30,7 +30,7 @@ SECRET_KEY = "django-insecure-osa635+fzr039o=3j#-^xy6c&9ylm846ea6_mw#)9_vv@0nvmk
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [".heokuapp.com"]
 
 
 # Application definition
@@ -78,7 +78,7 @@ WSGI_APPLICATION = "myproj.wsgi.application"
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
-# ATABASES = {
+# DATABASES = {
 #   "default": {
 #       "ENGINE": "django.db.backends.sqlite3",
 #       "NAME": BASE_DIR / "db.sqlite3",
@@ -127,3 +127,5 @@ STATIC_URL = "static/"
 MAILERS = {
     "default": {"BACKEND": "django.core.mail.backends.console.EmailBackend", },
 }
+
+DISABLE_COLLECTSTATIC = 1

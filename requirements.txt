@@ -2,6 +2,8 @@ asgiref==3.14.0
 dj-database-url==0.5.0
 Django==6.1.4
 greenlet==3.5.6
+gunicorn==23.0.0
+packaging==26.4
 pip==26.3.1
 psycopg2==2.9.13
 SQLAlchemy==1.4.0
