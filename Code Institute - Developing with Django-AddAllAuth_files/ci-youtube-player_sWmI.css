@@ -1,0 +1,125 @@
+@font-face {
+  font-family: 'VideoJS';
+  src: url('https://cypher-hosted-files.s3.eu-west-1.amazonaws.com/cdn/ci-youtube-player/VideoJS.ttf') format('ttf'),
+       url('https://cypher-hosted-files.s3.eu-west-1.amazonaws.com/cdn/ci-youtube-player/VideoJS.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.vjs-control-bar * {
+  font-family: 'VideoJS', sans-serif !important;
+}
+
+.player-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 30px auto;
+}
+
+.player-wrapper.no-transcript .video-js {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Transcript styling */
+.ci-transcript {
+  width: 320px;
+  height: 480px;
+  overflow-y: auto;
+  padding: 0 10px;
+  font-family: sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+  background: transparent;
+  color: white;
+  font-family: Montserrat, sans-serif
+}
+
+.vjs-fullscreen-control:not(.vjs-custom-fullscreen-control) {
+    display: none !important;
+}
+
+.vjs-picture-in-picture-control {
+  display: none !important;
+}
+
+.materialStyle .vjs-poster img,
+.vjs-poster img {
+    object-fit: cover;
+    height: 100% !important;
+}
+
+/* Active fullscreen: exit icon */
+.video-js .vjs-fullscreen-control.vjs-exit .vjs-icon-placeholder:before {
+    content: "\f109";
+}
+
+.vjs-control-bar *:not(.vjs-selected *) {
+    color: #fff;
+}
+
+.vjs-control-bar *.vjs-selected .vjs-menu-item-text {
+    color: #000;
+}
+
+/* Cue highlighting */
+.cue {
+  padding: 5px;
+  cursor: pointer;
+}
+.cue.active {
+  font-weight: bold;
+}
+
+/* FULLSCREEN layout */
+.player-wrapper:fullscreen,
+.player-wrapper:-webkit-full-screen,
+.player-wrapper:-moz-full-screen,
+.player-wrapper:-ms-fullscreen,
+.player-wrapper:-o-full-screen {
+  flex-direction: row;
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+}
+
+.vjs-fullscreen-enabled .video-js,
+.vjs-fullscreen-enabled .ci-transcript {
+  height: 100% !important; 
+}
+
+.player-wrapper:fullscreen .video-js,
+.player-wrapper:-webkit-full-screen .video-js,
+.player-wrapper:-moz-full-screen .video-js {
+  flex: 1;
+  height: 100% !important;
+}
+
+.player-wrapper:fullscreen .ci-transcript,
+.player-wrapper:-webkit-full-screen .ci-transcript,
+.player-wrapper:-moz-full-screen .ci-transcript {
+  height: 100%;
+  width: 30%;
+  max-width: 400px;
+  overflow-y: auto;
+  color: white;
+
+}
+.player-wrapper {
+    width: 80%;
+    border-radius: 5px;
+    padding: 12px;
+    background-color: rgb(45, 58, 67);
+}
+.player-wrapper .video-js {
+    width: 65%
+}
+
+.player-wrapper .ci-transcript {
+    width: 35%;
+}
+

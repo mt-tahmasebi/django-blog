@@ -1,0 +1,6 @@
+body.evo {
+  --active-color: #F3654A !important;
+  --active-color-hover: 243, 101, 74 !important;
+  --active-color-bg-light: rgba(243, 101, 74, 0.05) !important;
+  --left-bar-bg: #0B0F1F !important;
+}
