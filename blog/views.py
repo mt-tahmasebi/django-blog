@@ -1,7 +1,7 @@
 from django.shortcuts import render, get_object_or_404
 from django.views import generic
 from .models import Post
-from comment.models import Comment
+# from comment.models import Comment
 from .forms import CommentForm
 from django.contrib import messages
 
@@ -29,7 +29,7 @@ def post_detail(request, slug):
     queryset = Post.objects.filter(status=1)
     post = get_object_or_404(queryset, slug=slug)
 
-    comments = Comment.objects.all().order_by("-created_on")
+    comments = post.comments.all().order_by("-created_on")
     comment_count = comments.filter(approved=True).count()
 
     if request.method == "POST":
